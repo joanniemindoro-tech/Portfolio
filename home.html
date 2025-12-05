@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+    <title>Home</title>
+</head>
+<body>
+    <nav>
+        <h2 style="color:#4a2f03; font-weight:700;">Joannie</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <a href="#contact" class="contact-btn">Contact</a>
+        <button id="logout-btn" class="logout-btn">Logout</button>
+        <script>
+  const logoutBtn = document.getElementById('logout-btn');
+
+  logoutBtn.addEventListener('click', () => {
+    // Example logout action: clear localStorage/sessionStorage
+    localStorage.clear();
+    sessionStorage.clear();
+
+    // Optionally redirect to login page
+    alert('You have been logged out!');
+    window.location.href = 'index.html'; // Change to your login page
+  });
+</script>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="profile-wrapper">
+            <img src="profile.jpg" alt="Profile Photo" />
+        </div>
+
+        <div class="hero-text">
+            <h1>Hey I'm <span>Joannie</span></h1>
+            <h2>I'm a <span>Developer</span></h2>
+            <p>Hello! I'm a passionate developer who loves creating projects, exploring new technologies, and sharing knowledge. Check out my work below!</p>
+
+            <div class="socials">
+                <a href="#"><i class="fab fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+
+            <a class="cv-btn" href="CV.pdf">Download CV</a>
+        </div>
+    </section>
+
+    <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Joannie Mindoro, a passionate and creative web developer who loves building responsive and interactive websites. I enjoy working with HTML, CSS, and JavaScript to create smooth user experiences, and I’m always eager to learn new technologies. I’m detail-oriented, problem-solving driven, and constantly exploring ways to improve my skills through personal projects and innovative design.</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>UI/UX Design</span>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Services</h2>
+    <div class="services-list">
+        <div class="service-card">
+            <h3>Web Development</h3>
+            <p>Creating responsive and dynamic websites that look great on all devices.</p>
+        </div>
+        <div class="service-card">
+            <h3>UI/UX Design</h3>
+            <p>Designing intuitive interfaces and enjoyable user experiences.</p>
+        </div>
+        <div class="service-card">
+            <h3>Freelancing</h3>
+            <p>Offering development and design solutions for clients worldwide.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BLOGS -->
+<section id="blogs">
+    <h2>Blogs</h2>
+    <div class="blogs-list">
+        <div class="blog-card">
+            <h3>Learning JavaScript</h3>
+            <p>Tips and tricks for mastering JavaScript as a beginner.</p>
+        </div>
+        <div class="blog-card">
+            <h3>Modern Web Design</h3>
+            <p>Insights into creating user-friendly and visually appealing websites.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-list">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio showcasing my skills and projects, fully responsive and interactive.</p>
+        </div>
+        <div class="project-card">
+            <h3>Task Manager App</h3>
+            <p>An app to organize tasks, track progress, and improve productivity.</p>
+        </div>
+        <div class="project-card">
+            <h3>E-commerce Website</h3>
+            <p>A complete online store project with shopping cart functionality and payment integration.</p>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonials-list">
+        <p>"Joannie is a highly skilled developer who delivers top-quality work. Highly recommended!"</p>
+        <p>"Amazing collaboration and problem-solving skills. Joannie helped us build our website efficiently."</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out for collaborations, projects, or just a friendly hello!</p>
+    <form id="contactForm">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+    <footer>
+        <p>&copy; 2025 Joannie. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Navigation active link highlight on scroll
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('nav ul li a');
+
+window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+        if (pageYOffset >= sectionTop) {
+            current = section.getAttribute('id');
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+            link.classList.add('active');
+        }
+    });
+});
+
+// Smooth Scroll
+navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+        });
+    });
+});
+
+// Typing effect for role
+const role = document.querySelector('.hero-text h2 span');
+const words = ['Developer', 'Designer', 'Freelancer'];
+let idx = 0;
+let charIdx = 0;
+let deleting = false;
+
+function type() {
+    let currentWord = words[idx];
+    if (!deleting) {
+        role.textContent = currentWord.slice(0, charIdx++);
+        if (charIdx > currentWord.length) {
+            deleting = true;
+            setTimeout(type, 1000);
+            return;
+        }
+    } else {
+        role.textContent = currentWord.slice(0, charIdx--);
+        if (charIdx < 0) {
+            deleting = false;
+            idx = (idx + 1) % words.length;
+        }
+    }
+    setTimeout(type, deleting ? 80 : 120);
+}
+
+type();
+
+// Contact Form Validation
+const form = document.getElementById('contactForm');
+const formMessage = document.getElementById('formMessage');
+
+form.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    if (name === "" || email === "" || message === "") {
+        formMessage.textContent = "Please fill out all fields.";
+        formMessage.style.color = "red";
+        return;
+    }
+
+    formMessage.textContent = "Message sent successfully!";
+    formMessage.style.color = "green";
+
+    form.reset();
+});
+
+    </script>
+</body>
+</html>
